@@ -392,7 +392,7 @@
   title_fi: Kaksi kaupunkia
   author: Charles Dickens
   published: 1859
-  read: false
+  read: true
 - title_en: Great Expectations
   title_fi: Loistava tulevaisuus
   author: Charles Dickens
